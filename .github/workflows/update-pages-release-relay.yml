@@ -15,8 +15,7 @@ jobs:
     # tags do not need to be rewritten. Dispatch completions never relay again.
     if: >-
       github.event.repository.private == false &&
-      github.event.workflow_run.event == 'release' &&
-      github.event.workflow_run.conclusion == 'success'
+      github.event.workflow_run.event == 'release'
     runs-on: ubuntu-24.04
     steps:
       - name: Recover legacy release-triggered Pages deployments
@@ -26,9 +25,10 @@ jobs:
           DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
           RUN_ID: ${{ github.event.workflow_run.id }}
         run: |
-          # New release workflows already dispatched; avoid a duplicate request.
+          # Old tags can no longer deploy when Pages is restricted to main;
+          # relay those failed runs too, but not successful dispatch jobs.
           relayed=$(gh api "repos/$REPOSITORY/actions/runs/$RUN_ID/jobs" \
-            --jq 'any(.jobs[]; .name == "request-deployment")')
+            --jq 'any(.jobs[]; .name == "request-deployment" and .conclusion == "success")')
           if [ "$relayed" = "true" ]; then
             echo "Release event already relayed by its workflow."
             exit 0

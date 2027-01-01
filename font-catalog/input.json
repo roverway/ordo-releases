@@ -1,0 +1,358 @@
+{
+  "schemaVersion": 1,
+  "revision": 1,
+  "fonts": [
+    {
+      "id": "sarasaGothic",
+      "name": {
+        "zh": "更纱黑体",
+        "en": "Sarasa Gothic"
+      },
+      "description": {
+        "zh": "配有相协调的西文和等宽变体的中日韩黑体家族。简体中文界面可选 SarasaUiSC-TTF。",
+        "en": "A CJK gothic family with coordinated Latin and monospace variants. For Simplified Chinese interface text, choose SarasaUiSC-TTF."
+      },
+      "category": "sans",
+      "source": "officialRedirect",
+      "officialUrl": "https://github.com/be5invis/Sarasa-Gothic/releases",
+      "license": {
+        "id": "OFL-1.1",
+        "url": "https://github.com/be5invis/Sarasa-Gothic/blob/7e4d1074d586870d64d8a8486b65d31bcb6b3b3d/LICENSE",
+        "credit": {
+          "zh": "Belleve Invis 与贡献者 · SIL 开放字体许可证 1.1；组件署名见官方发布页。",
+          "en": "Belleve Invis and contributors · SIL Open Font License 1.1; see the release for component credits."
+        }
+      }
+    },
+    {
+      "id": "notoSansSc",
+      "name": {
+        "zh": "Noto Sans SC（简体中文）",
+        "en": "Noto Sans SC"
+      },
+      "description": {
+        "zh": "Noto 泛中日韩无衬线家族的简体中文版，提供常规（400）和中等（500）两个静态字重。",
+        "en": "The Simplified Chinese edition of Noto’s pan-CJK sans-serif family, with static Regular (400) and Medium (500) faces."
+      },
+      "category": "sans",
+      "source": "directDownload",
+      "officialUrl": "https://github.com/notofonts/noto-cjk/releases/tag/Sans2.004",
+      "license": {
+        "id": "OFL-1.1",
+        "url": "https://raw.githubusercontent.com/notofonts/noto-cjk/523d033d6cb47f4a80c58a35753646f5c3608a78/LICENSE",
+        "credit": {
+          "zh": "Noto CJK · 字体版权 © 2014–2021 Adobe · SIL 开放字体许可证 1.1",
+          "en": "Noto CJK · Font copyright © 2014–2021 Adobe · SIL Open Font License 1.1"
+        }
+      },
+      "files": [
+        {
+          "name": "NotoSansSC-Regular.otf",
+          "weight": 400,
+          "mirrors": [
+            {
+              "url": "https://raw.githubusercontent.com/notofonts/noto-cjk/523d033d6cb47f4a80c58a35753646f5c3608a78/Sans/SubsetOTF/SC/NotoSansSC-Regular.otf",
+              "region": "international",
+              "priority": 0
+            },
+            {
+              "url": "https://fastly.jsdelivr.net/gh/notofonts/noto-cjk@523d033d6cb47f4a80c58a35753646f5c3608a78/Sans/SubsetOTF/SC/NotoSansSC-Regular.otf",
+              "region": "any",
+              "priority": 1
+            },
+            {
+              "url": "https://gcore.jsdelivr.net/gh/notofonts/noto-cjk@523d033d6cb47f4a80c58a35753646f5c3608a78/Sans/SubsetOTF/SC/NotoSansSC-Regular.otf",
+              "region": "china",
+              "priority": 0
+            }
+          ]
+        },
+        {
+          "name": "NotoSansSC-Medium.otf",
+          "weight": 500,
+          "mirrors": [
+            {
+              "url": "https://raw.githubusercontent.com/notofonts/noto-cjk/523d033d6cb47f4a80c58a35753646f5c3608a78/Sans/SubsetOTF/SC/NotoSansSC-Medium.otf",
+              "region": "international",
+              "priority": 0
+            },
+            {
+              "url": "https://fastly.jsdelivr.net/gh/notofonts/noto-cjk@523d033d6cb47f4a80c58a35753646f5c3608a78/Sans/SubsetOTF/SC/NotoSansSC-Medium.otf",
+              "region": "any",
+              "priority": 1
+            },
+            {
+              "url": "https://gcore.jsdelivr.net/gh/notofonts/noto-cjk@523d033d6cb47f4a80c58a35753646f5c3608a78/Sans/SubsetOTF/SC/NotoSansSC-Medium.otf",
+              "region": "china",
+              "priority": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "harmonyOsSans",
+      "name": {
+        "zh": "HarmonyOS Sans SC",
+        "en": "HarmonyOS Sans SC"
+      },
+      "description": {
+        "zh": "华为界面黑体的简体中文版。",
+        "en": "The Simplified Chinese variant of Huawei’s interface sans serif."
+      },
+      "category": "sans",
+      "source": "officialRedirect",
+      "officialUrl": "https://developer.huawei.com/consumer/cn/design/resource-V1/",
+      "license": {
+        "id": "LicenseRef-HarmonyOS-Sans",
+        "url": "https://developer.huawei.com/consumer/cn/forum/topic/0202171228621328598",
+        "credit": {
+          "zh": "华为终端 · 以官方字体包内的 HarmonyOS Sans 许可为准。",
+          "en": "Huawei Device · See the HarmonyOS Sans license in the official package."
+        }
+      }
+    },
+    {
+      "id": "lxgwNeoXiHei",
+      "name": {
+        "zh": "霞鹜新晰黑",
+        "en": "LXGW Neo XiHei"
+      },
+      "description": {
+        "zh": "笔画清晰匀称的中文无衬线字体。",
+        "en": "A Chinese sans serif with crisp, even strokes."
+      },
+      "category": "sans",
+      "source": "officialRedirect",
+      "officialUrl": "https://github.com/lxgw/LxgwNeoXiHei/releases",
+      "license": {
+        "id": "IPA",
+        "url": "https://github.com/lxgw/LxgwNeoXiHei/blob/b8e71b7135ff4a02cee5267481cbf2b85a4e9ed1/LICENSE.md",
+        "credit": {
+          "zh": "霞鹜与贡献者 · IPA 字体许可证 1.0",
+          "en": "LXGW and contributors · IPA Font License 1.0"
+        }
+      }
+    },
+    {
+      "id": "miSans",
+      "name": {
+        "zh": "MiSans",
+        "en": "MiSans"
+      },
+      "description": {
+        "zh": "小米面向屏幕和界面文字设计的简洁无衬线字体。",
+        "en": "Xiaomi’s clean sans serif for screen and interface text."
+      },
+      "category": "sans",
+      "source": "officialRedirect",
+      "officialUrl": "https://hyperos.mi.com/font/download",
+      "license": {
+        "id": "LicenseRef-MiSans",
+        "url": "https://hyperos.mi.com/font-download/MiSans%E5%AD%97%E4%BD%93%E7%9F%A5%E8%AF%86%E4%BA%A7%E6%9D%83%E8%AE%B8%E5%8F%AF%E5%8D%8F%E8%AE%AE.pdf",
+        "credit": {
+          "zh": "小米 · 以官网的 MiSans 许可为准。",
+          "en": "Xiaomi · See the MiSans license on the official site."
+        }
+      }
+    },
+    {
+      "id": "oppoSans",
+      "name": {
+        "zh": "OPPO Sans 4.0",
+        "en": "OPPO Sans 4.0"
+      },
+      "description": {
+        "zh": "为 ColorOS 设计的字体，精选 4.0 版。",
+        "en": "The 4.0 edition of the typeface designed for ColorOS."
+      },
+      "category": "sans",
+      "source": "officialRedirect",
+      "officialUrl": "https://www.coloros.com/article/A00000074/",
+      "license": {
+        "id": "LicenseRef-OPPO-Sans",
+        "url": "https://www.coloros.com/article/A00000074/",
+        "credit": {
+          "zh": "OPPO · 以 ColorOS 公布的 OPPO Sans 4.0 使用条款为准。",
+          "en": "OPPO · See the usage terms for OPPO Sans 4.0 from ColorOS."
+        }
+      }
+    },
+    {
+      "id": "alibabaPuHuiTi",
+      "name": {
+        "zh": "阿里巴巴普惠体 3.0",
+        "en": "Alibaba PuHuiTi 3.0"
+      },
+      "description": {
+        "zh": "为商业场景与界面易读性设计的无衬线字体。",
+        "en": "A sans serif designed for clear reading in commerce and interfaces."
+      },
+      "category": "sans",
+      "source": "officialRedirect",
+      "officialUrl": "https://www.alibabafonts.com/#/font",
+      "license": {
+        "id": "LicenseRef-Alibaba-PuHuiTi",
+        "url": "https://www.alibabafonts.com/#/font",
+        "credit": {
+          "zh": "阿里巴巴 · 以官网的普惠体许可为准。",
+          "en": "Alibaba · See the Alibaba PuHuiTi license on the official site."
+        }
+      }
+    },
+    {
+      "id": "notoSerifSc",
+      "name": {
+        "zh": "Noto Serif SC（简体中文）",
+        "en": "Noto Serif SC"
+      },
+      "description": {
+        "zh": "Noto 泛中日韩衬线家族的简体中文版，提供常规（400）和中等（500）两个静态字重。",
+        "en": "The Simplified Chinese edition of Noto’s pan-CJK serif family, with static Regular (400) and Medium (500) faces."
+      },
+      "category": "serif",
+      "source": "directDownload",
+      "officialUrl": "https://github.com/notofonts/noto-cjk/releases/tag/Serif2.003",
+      "license": {
+        "id": "OFL-1.1",
+        "url": "https://raw.githubusercontent.com/notofonts/noto-cjk/9b0f1436e455d902de067a2501422e5dc71ad16b/Serif/LICENSE",
+        "credit": {
+          "zh": "Noto CJK · 字体版权 © 2017–2024 Adobe · SIL 开放字体许可证 1.1",
+          "en": "Noto CJK · Font copyright © 2017–2024 Adobe · SIL Open Font License 1.1"
+        }
+      },
+      "files": [
+        {
+          "name": "NotoSerifSC-Regular.otf",
+          "weight": 400,
+          "mirrors": [
+            {
+              "url": "https://raw.githubusercontent.com/notofonts/noto-cjk/9b0f1436e455d902de067a2501422e5dc71ad16b/Serif/SubsetOTF/SC/NotoSerifSC-Regular.otf",
+              "region": "international",
+              "priority": 0
+            },
+            {
+              "url": "https://fastly.jsdelivr.net/gh/notofonts/noto-cjk@9b0f1436e455d902de067a2501422e5dc71ad16b/Serif/SubsetOTF/SC/NotoSerifSC-Regular.otf",
+              "region": "any",
+              "priority": 1
+            },
+            {
+              "url": "https://gcore.jsdelivr.net/gh/notofonts/noto-cjk@9b0f1436e455d902de067a2501422e5dc71ad16b/Serif/SubsetOTF/SC/NotoSerifSC-Regular.otf",
+              "region": "china",
+              "priority": 0
+            }
+          ]
+        },
+        {
+          "name": "NotoSerifSC-Medium.otf",
+          "weight": 500,
+          "mirrors": [
+            {
+              "url": "https://raw.githubusercontent.com/notofonts/noto-cjk/9b0f1436e455d902de067a2501422e5dc71ad16b/Serif/SubsetOTF/SC/NotoSerifSC-Medium.otf",
+              "region": "international",
+              "priority": 0
+            },
+            {
+              "url": "https://fastly.jsdelivr.net/gh/notofonts/noto-cjk@9b0f1436e455d902de067a2501422e5dc71ad16b/Serif/SubsetOTF/SC/NotoSerifSC-Medium.otf",
+              "region": "any",
+              "priority": 1
+            },
+            {
+              "url": "https://gcore.jsdelivr.net/gh/notofonts/noto-cjk@9b0f1436e455d902de067a2501422e5dc71ad16b/Serif/SubsetOTF/SC/NotoSerifSC-Medium.otf",
+              "region": "china",
+              "priority": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zhuqueFangsong",
+      "name": {
+        "zh": "朱雀仿宋",
+        "en": "Zhuque Fangsong"
+      },
+      "description": {
+        "zh": "取意于传统印刷、笔画纤细的仿宋字体。",
+        "en": "A Fangsong face with fine strokes inspired by traditional print."
+      },
+      "category": "serif",
+      "source": "officialRedirect",
+      "officialUrl": "https://github.com/TrionesType/zhuque/releases",
+      "license": {
+        "id": "OFL-1.1",
+        "url": "https://github.com/TrionesType/zhuque/blob/803217b9663d1c6e1402e91acc94e4f572713d73/LICENSE.txt",
+        "credit": {
+          "zh": "璇玑造字 · SIL 开放字体许可证 1.1",
+          "en": "Triones Type · SIL Open Font License 1.1"
+        }
+      }
+    },
+    {
+      "id": "lxgwWenKai",
+      "name": {
+        "zh": "霞鹜文楷",
+        "en": "LXGW WenKai"
+      },
+      "description": {
+        "zh": "融合楷书与手写形态的中文阅读字体。",
+        "en": "A Chinese reading face blending regular-script and handwritten forms."
+      },
+      "category": "handwriting",
+      "source": "officialRedirect",
+      "officialUrl": "https://github.com/lxgw/LxgwWenKai/releases",
+      "license": {
+        "id": "OFL-1.1",
+        "url": "https://github.com/lxgw/LxgwWenKai/blob/4becfb4d5cf0c92cfdb60a6e9b504bda43315325/OFL.txt",
+        "credit": {
+          "zh": "霞鹜，基于 Fontworks 的 Klee One · SIL 开放字体许可证 1.1",
+          "en": "LXGW; based on Fontworks Klee One · SIL Open Font License 1.1"
+        }
+      }
+    },
+    {
+      "id": "lxgwWenKaiScreen",
+      "name": {
+        "zh": "霞鹜文楷屏幕版",
+        "en": "LXGW WenKai Screen"
+      },
+      "description": {
+        "zh": "面向屏幕的霞鹜文楷版本，增强了文字与背景的对比。",
+        "en": "A screen-oriented edition of LXGW WenKai with stronger contrast against the background."
+      },
+      "category": "handwriting",
+      "source": "officialRedirect",
+      "officialUrl": "https://github.com/lxgw/LxgwWenKai-Screen/releases",
+      "license": {
+        "id": "LicenseRef-LXGW-WenKai-Screen",
+        "url": "https://github.com/lxgw/LxgwWenKai-Screen/tree/34f2c5602eb51d7455a0032c56ea9b0029edab53",
+        "credit": {
+          "zh": "霞鹜，经霞鹜文楷派生自 Fontworks 的 Klee One · SIL 开放字体许可证 1.1",
+          "en": "LXGW; derived from Fontworks Klee One via LXGW WenKai · SIL Open Font License 1.1"
+        }
+      }
+    },
+    {
+      "id": "smileySans",
+      "name": {
+        "zh": "得意黑",
+        "en": "Smiley Sans"
+      },
+      "description": {
+        "zh": "将斜势中文字形与拉丁字母搭配的窄体标题字体。",
+        "en": "A condensed display face pairing slanted Chinese forms with Latin lettering."
+      },
+      "category": "display",
+      "source": "officialRedirect",
+      "officialUrl": "https://github.com/atelier-anchor/smiley-sans/releases",
+      "license": {
+        "id": "OFL-1.1",
+        "url": "https://github.com/atelier-anchor/smiley-sans/blob/67e3821f4b06cbd7155fa6fa69daff4b6f311b76/LICENSE",
+        "credit": {
+          "zh": "atelierAnchor · SIL 开放字体许可证 1.1",
+          "en": "atelierAnchor · SIL Open Font License 1.1"
+        }
+      }
+    }
+  ]
+}

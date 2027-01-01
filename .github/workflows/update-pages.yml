@@ -60,6 +60,32 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           REPOSITORY: ${{ github.repository }}
         run: python3 tool/update_feed.py pages --repository "$REPOSITORY" --output _site/updates.json
+      - name: Validate and copy the font catalog into the Pages artifact
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+
+          def unique(pairs):
+              result = dict(pairs)
+              if len(result) != len(pairs):
+                  raise ValueError('duplicate field in fonts.json')
+              return result
+
+          def reject_constant(value):
+              raise ValueError(f'invalid JSON number: {value}')
+
+          source = Path('fonts.json')
+          if source.is_symlink() or not source.is_file() or not 0 < source.stat().st_size <= 524288:
+              raise ValueError('expected a regular, non-empty fonts.json of at most 512 KiB')
+          data = source.read_bytes()
+          catalog = json.loads(data.decode('utf-8'), object_pairs_hook=unique, parse_constant=reject_constant)
+          if not (isinstance(catalog, dict) and type(catalog.get('schemaVersion')) is int
+                  and catalog['schemaVersion'] == 1 and type(catalog.get('revision')) is int
+                  and 1 <= catalog['revision'] <= 9007199254740991 and isinstance(catalog.get('fonts'), list)):
+              raise ValueError('invalid v1 font catalog envelope')
+          Path('_site/fonts.json').write_bytes(data)
+          PY
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
@@ -71,3 +97,22 @@ jobs:
         run: |
           python3 tool/verify_update_feed.py --url "${PAGE_URL%/}/updates.json" \
             --expected-file _site/updates.json --attempts 18 --interval 10
+      - name: Verify the actual public font catalog bytes
+        env:
+          PAGE_URL: ${{ steps.deployment.outputs.page_url }}
+        run: |
+          downloaded=$(mktemp "$RUNNER_TEMP/fonts.XXXXXX")
+          trap 'rm -f -- "$downloaded"' EXIT
+          for attempt in {1..12}; do
+            if status=$(curl --disable --proto '=https' --fail --silent --show-error \
+              --connect-timeout 5 --max-time 15 --max-filesize 524288 --header 'Cache-Control: no-cache' \
+              --output "$downloaded" --write-out '%{http_code}' "${PAGE_URL%/}/fonts.json") &&
+              [[ "$status" == 200 ]] && cmp -s -- _site/fonts.json "$downloaded"; then
+              echo 'Verified public fonts.json bytes.'
+              exit 0
+            fi
+            echo "Public fonts.json verification attempt $attempt/12 failed (HTTP ${status:-000})."
+            if (( attempt < 12 )); then sleep 10; fi
+          done
+          echo '::error::Could not verify that public fonts.json matches the deployed artifact byte-for-byte.'
+          exit 1
