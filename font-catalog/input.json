@@ -1,28 +1,93 @@
 {
   "schemaVersion": 1,
-  "revision": 1,
+  "revision": 2,
   "fonts": [
     {
       "id": "sarasaGothic",
       "name": {
-        "zh": "更纱黑体",
-        "en": "Sarasa Gothic"
+        "zh": "更纱黑体（Sarasa UI SC）",
+        "en": "Sarasa UI SC"
       },
       "description": {
-        "zh": "配有相协调的西文和等宽变体的中日韩黑体家族。简体中文界面可选 SarasaUiSC-TTF。",
-        "en": "A CJK gothic family with coordinated Latin and monospace variants. For Simplified Chinese interface text, choose SarasaUiSC-TTF."
+        "zh": "基于 Inter 与思源黑体的中英混排黑体，提供常规（400）、半粗（600）和粗体（700）三个静态字重（Unhinted 1.0.44）。",
+        "en": "A CJK UI gothic pairing Inter with Source Han Sans, with static Regular (400), SemiBold (600), and Bold (700) faces (Unhinted 1.0.44)."
       },
       "category": "sans",
-      "source": "officialRedirect",
+      "source": "directDownload",
       "officialUrl": "https://github.com/be5invis/Sarasa-Gothic/releases",
       "license": {
         "id": "OFL-1.1",
-        "url": "https://github.com/be5invis/Sarasa-Gothic/blob/7e4d1074d586870d64d8a8486b65d31bcb6b3b3d/LICENSE",
+        "url": "https://raw.githubusercontent.com/roverway/ordo-releases/9e442d866ac76968eae55a88a713ae87c473ae59/fonts/sarasa-ui-sc/LICENSE",
         "credit": {
-          "zh": "Belleve Invis 与贡献者 · SIL 开放字体许可证 1.1；组件署名见官方发布页。",
-          "en": "Belleve Invis and contributors · SIL Open Font License 1.1; see the release for component credits."
+          "zh": "Belleve Invis、Inter 与 Adobe · SIL 开放字体许可证 1.1",
+          "en": "Belleve Invis, Inter, and Adobe · SIL Open Font License 1.1"
         }
-      }
+      },
+      "files": [
+        {
+          "name": "SarasaUiSC-Regular.ttf",
+          "weight": 400,
+          "mirrors": [
+            {
+              "url": "https://raw.githubusercontent.com/roverway/ordo-releases/9e442d866ac76968eae55a88a713ae87c473ae59/fonts/sarasa-ui-sc/SarasaUiSC-Regular.ttf",
+              "region": "international",
+              "priority": 0
+            },
+            {
+              "url": "https://fastly.jsdelivr.net/gh/roverway/ordo-releases@9e442d866ac76968eae55a88a713ae87c473ae59/fonts/sarasa-ui-sc/SarasaUiSC-Regular.ttf",
+              "region": "any",
+              "priority": 1
+            },
+            {
+              "url": "https://gcore.jsdelivr.net/gh/roverway/ordo-releases@9e442d866ac76968eae55a88a713ae87c473ae59/fonts/sarasa-ui-sc/SarasaUiSC-Regular.ttf",
+              "region": "china",
+              "priority": 0
+            }
+          ]
+        },
+        {
+          "name": "SarasaUiSC-SemiBold.ttf",
+          "weight": 600,
+          "mirrors": [
+            {
+              "url": "https://raw.githubusercontent.com/roverway/ordo-releases/9e442d866ac76968eae55a88a713ae87c473ae59/fonts/sarasa-ui-sc/SarasaUiSC-SemiBold.ttf",
+              "region": "international",
+              "priority": 0
+            },
+            {
+              "url": "https://fastly.jsdelivr.net/gh/roverway/ordo-releases@9e442d866ac76968eae55a88a713ae87c473ae59/fonts/sarasa-ui-sc/SarasaUiSC-SemiBold.ttf",
+              "region": "any",
+              "priority": 1
+            },
+            {
+              "url": "https://gcore.jsdelivr.net/gh/roverway/ordo-releases@9e442d866ac76968eae55a88a713ae87c473ae59/fonts/sarasa-ui-sc/SarasaUiSC-SemiBold.ttf",
+              "region": "china",
+              "priority": 0
+            }
+          ]
+        },
+        {
+          "name": "SarasaUiSC-Bold.ttf",
+          "weight": 700,
+          "mirrors": [
+            {
+              "url": "https://raw.githubusercontent.com/roverway/ordo-releases/9e442d866ac76968eae55a88a713ae87c473ae59/fonts/sarasa-ui-sc/SarasaUiSC-Bold.ttf",
+              "region": "international",
+              "priority": 0
+            },
+            {
+              "url": "https://fastly.jsdelivr.net/gh/roverway/ordo-releases@9e442d866ac76968eae55a88a713ae87c473ae59/fonts/sarasa-ui-sc/SarasaUiSC-Bold.ttf",
+              "region": "any",
+              "priority": 1
+            },
+            {
+              "url": "https://gcore.jsdelivr.net/gh/roverway/ordo-releases@9e442d866ac76968eae55a88a713ae87c473ae59/fonts/sarasa-ui-sc/SarasaUiSC-Bold.ttf",
+              "region": "china",
+              "priority": 0
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "notoSansSc",
@@ -31,8 +96,8 @@
         "en": "Noto Sans SC"
       },
       "description": {
-        "zh": "Noto 泛中日韩无衬线家族的简体中文版，提供常规（400）和中等（500）两个静态字重。",
-        "en": "The Simplified Chinese edition of Noto’s pan-CJK sans-serif family, with static Regular (400) and Medium (500) faces."
+        "zh": "Noto 泛中日韩无衬线家族的简体中文版，提供常规（400）、中等（500）和粗体（700）三个静态字重。",
+        "en": "The Simplified Chinese edition of Noto’s pan-CJK sans-serif family, with static Regular (400), Medium (500), and Bold (700) faces."
       },
       "category": "sans",
       "source": "directDownload",
@@ -87,6 +152,27 @@
               "priority": 0
             }
           ]
+        },
+        {
+          "name": "NotoSansSC-Bold.otf",
+          "weight": 700,
+          "mirrors": [
+            {
+              "url": "https://raw.githubusercontent.com/notofonts/noto-cjk/523d033d6cb47f4a80c58a35753646f5c3608a78/Sans/SubsetOTF/SC/NotoSansSC-Bold.otf",
+              "region": "international",
+              "priority": 0
+            },
+            {
+              "url": "https://fastly.jsdelivr.net/gh/notofonts/noto-cjk@523d033d6cb47f4a80c58a35753646f5c3608a78/Sans/SubsetOTF/SC/NotoSansSC-Bold.otf",
+              "region": "any",
+              "priority": 1
+            },
+            {
+              "url": "https://gcore.jsdelivr.net/gh/notofonts/noto-cjk@523d033d6cb47f4a80c58a35753646f5c3608a78/Sans/SubsetOTF/SC/NotoSansSC-Bold.otf",
+              "region": "china",
+              "priority": 0
+            }
+          ]
         }
       ]
     },
@@ -119,20 +205,43 @@
         "en": "LXGW Neo XiHei"
       },
       "description": {
-        "zh": "笔画清晰匀称的中文无衬线字体。",
-        "en": "A Chinese sans serif with crisp, even strokes."
+        "zh": "笔画清晰匀称的中文无衬线字体，提供常规（400）静态单字重（v1.309）。",
+        "en": "A Chinese sans serif with crisp, even strokes, with a static Regular (400) face (v1.309)."
       },
       "category": "sans",
-      "source": "officialRedirect",
+      "source": "directDownload",
       "officialUrl": "https://github.com/lxgw/LxgwNeoXiHei/releases",
       "license": {
         "id": "IPA",
-        "url": "https://github.com/lxgw/LxgwNeoXiHei/blob/b8e71b7135ff4a02cee5267481cbf2b85a4e9ed1/LICENSE.md",
+        "url": "https://raw.githubusercontent.com/roverway/ordo-releases/9e442d866ac76968eae55a88a713ae87c473ae59/fonts/lxgw-neo-xihei/LICENSE.md",
         "credit": {
           "zh": "霞鹜与贡献者 · IPA 字体许可证 1.0",
           "en": "LXGW and contributors · IPA Font License 1.0"
         }
-      }
+      },
+      "files": [
+        {
+          "name": "LXGWNeoXiHei.ttf",
+          "weight": 400,
+          "mirrors": [
+            {
+              "url": "https://raw.githubusercontent.com/roverway/ordo-releases/9e442d866ac76968eae55a88a713ae87c473ae59/fonts/lxgw-neo-xihei/LXGWNeoXiHei.ttf",
+              "region": "international",
+              "priority": 0
+            },
+            {
+              "url": "https://fastly.jsdelivr.net/gh/roverway/ordo-releases@9e442d866ac76968eae55a88a713ae87c473ae59/fonts/lxgw-neo-xihei/LXGWNeoXiHei.ttf",
+              "region": "any",
+              "priority": 1
+            },
+            {
+              "url": "https://gcore.jsdelivr.net/gh/roverway/ordo-releases@9e442d866ac76968eae55a88a713ae87c473ae59/fonts/lxgw-neo-xihei/LXGWNeoXiHei.ttf",
+              "region": "china",
+              "priority": 0
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "miSans",
@@ -207,8 +316,8 @@
         "en": "Noto Serif SC"
       },
       "description": {
-        "zh": "Noto 泛中日韩衬线家族的简体中文版，提供常规（400）和中等（500）两个静态字重。",
-        "en": "The Simplified Chinese edition of Noto’s pan-CJK serif family, with static Regular (400) and Medium (500) faces."
+        "zh": "Noto 泛中日韩衬线家族的简体中文版，提供常规（400）、中等（500）和粗体（700）三个静态字重。",
+        "en": "The Simplified Chinese edition of Noto’s pan-CJK serif family, with static Regular (400), Medium (500), and Bold (700) faces."
       },
       "category": "serif",
       "source": "directDownload",
@@ -263,6 +372,27 @@
               "priority": 0
             }
           ]
+        },
+        {
+          "name": "NotoSerifSC-Bold.otf",
+          "weight": 700,
+          "mirrors": [
+            {
+              "url": "https://raw.githubusercontent.com/notofonts/noto-cjk/9b0f1436e455d902de067a2501422e5dc71ad16b/Serif/SubsetOTF/SC/NotoSerifSC-Bold.otf",
+              "region": "international",
+              "priority": 0
+            },
+            {
+              "url": "https://fastly.jsdelivr.net/gh/notofonts/noto-cjk@9b0f1436e455d902de067a2501422e5dc71ad16b/Serif/SubsetOTF/SC/NotoSerifSC-Bold.otf",
+              "region": "any",
+              "priority": 1
+            },
+            {
+              "url": "https://gcore.jsdelivr.net/gh/notofonts/noto-cjk@9b0f1436e455d902de067a2501422e5dc71ad16b/Serif/SubsetOTF/SC/NotoSerifSC-Bold.otf",
+              "region": "china",
+              "priority": 0
+            }
+          ]
         }
       ]
     },
@@ -273,42 +403,130 @@
         "en": "Zhuque Fangsong"
       },
       "description": {
-        "zh": "取意于传统印刷、笔画纤细的仿宋字体。",
-        "en": "A Fangsong face with fine strokes inspired by traditional print."
+        "zh": "取意于传统印刷、笔画纤细的仿宋字体，提供常规（400）静态单字重（上游预发布 v0.212）。",
+        "en": "A Fangsong face with fine strokes inspired by traditional print, with a static Regular (400) face (upstream prerelease v0.212)."
       },
       "category": "serif",
-      "source": "officialRedirect",
+      "source": "directDownload",
       "officialUrl": "https://github.com/TrionesType/zhuque/releases",
       "license": {
         "id": "OFL-1.1",
-        "url": "https://github.com/TrionesType/zhuque/blob/803217b9663d1c6e1402e91acc94e4f572713d73/LICENSE.txt",
+        "url": "https://raw.githubusercontent.com/roverway/ordo-releases/9e442d866ac76968eae55a88a713ae87c473ae59/fonts/zhuque-fangsong/LICENSE.txt",
         "credit": {
-          "zh": "璇玑造字 · SIL 开放字体许可证 1.1",
-          "en": "Triones Type · SIL Open Font License 1.1"
+          "zh": "璇玑造字 · 版权 © 2023 Zhejiang JadeFoci · SIL 开放字体许可证 1.1",
+          "en": "Triones Type · Copyright © 2023 Zhejiang JadeFoci · SIL Open Font License 1.1"
         }
-      }
+      },
+      "files": [
+        {
+          "name": "ZhuqueFangsong-Regular.ttf",
+          "weight": 400,
+          "mirrors": [
+            {
+              "url": "https://raw.githubusercontent.com/roverway/ordo-releases/9e442d866ac76968eae55a88a713ae87c473ae59/fonts/zhuque-fangsong/ZhuqueFangsong-Regular.ttf",
+              "region": "international",
+              "priority": 0
+            },
+            {
+              "url": "https://fastly.jsdelivr.net/gh/roverway/ordo-releases@9e442d866ac76968eae55a88a713ae87c473ae59/fonts/zhuque-fangsong/ZhuqueFangsong-Regular.ttf",
+              "region": "any",
+              "priority": 1
+            },
+            {
+              "url": "https://gcore.jsdelivr.net/gh/roverway/ordo-releases@9e442d866ac76968eae55a88a713ae87c473ae59/fonts/zhuque-fangsong/ZhuqueFangsong-Regular.ttf",
+              "region": "china",
+              "priority": 0
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "lxgwWenKai",
       "name": {
-        "zh": "霞鹜文楷",
-        "en": "LXGW WenKai"
+        "zh": "霞鹜文楷（Lite）",
+        "en": "LXGW WenKai Lite"
       },
       "description": {
-        "zh": "融合楷书与手写形态的中文阅读字体。",
-        "en": "A Chinese reading face blending regular-script and handwritten forms."
+        "zh": "融合楷书与手写形态的阅读字体（Lite 常用字版 v1.530），提供细体（300）、常规（400）和中等（500）三个静态字重。",
+        "en": "A Chinese reading face blending regular-script and handwritten forms (Lite v1.530), with static Light (300), Regular (400), and Medium (500) faces."
       },
       "category": "handwriting",
-      "source": "officialRedirect",
-      "officialUrl": "https://github.com/lxgw/LxgwWenKai/releases",
+      "source": "directDownload",
+      "officialUrl": "https://github.com/lxgw/LxgwWenKai-Lite/releases/tag/v1.530",
       "license": {
         "id": "OFL-1.1",
-        "url": "https://github.com/lxgw/LxgwWenKai/blob/4becfb4d5cf0c92cfdb60a6e9b504bda43315325/OFL.txt",
+        "url": "https://raw.githubusercontent.com/roverway/ordo-releases/9e442d866ac76968eae55a88a713ae87c473ae59/fonts/lxgw-wenkai-lite/OFL.txt",
         "credit": {
-          "zh": "霞鹜，基于 Fontworks 的 Klee One · SIL 开放字体许可证 1.1",
-          "en": "LXGW; based on Fontworks Klee One · SIL Open Font License 1.1"
+          "zh": "霞鹜，基于 Fontworks 的 Klee One · SIL 开放字体许可证 1.1（含附加条款）",
+          "en": "LXGW; based on Fontworks Klee One · SIL Open Font License 1.1 (with additional permission)"
         }
-      }
+      },
+      "files": [
+        {
+          "name": "LXGWWenKaiLite-Light.ttf",
+          "weight": 300,
+          "mirrors": [
+            {
+              "url": "https://raw.githubusercontent.com/roverway/ordo-releases/9e442d866ac76968eae55a88a713ae87c473ae59/fonts/lxgw-wenkai-lite/LXGWWenKaiLite-Light.ttf",
+              "region": "international",
+              "priority": 0
+            },
+            {
+              "url": "https://fastly.jsdelivr.net/gh/roverway/ordo-releases@9e442d866ac76968eae55a88a713ae87c473ae59/fonts/lxgw-wenkai-lite/LXGWWenKaiLite-Light.ttf",
+              "region": "any",
+              "priority": 1
+            },
+            {
+              "url": "https://gcore.jsdelivr.net/gh/roverway/ordo-releases@9e442d866ac76968eae55a88a713ae87c473ae59/fonts/lxgw-wenkai-lite/LXGWWenKaiLite-Light.ttf",
+              "region": "china",
+              "priority": 0
+            }
+          ]
+        },
+        {
+          "name": "LXGWWenKaiLite-Regular.ttf",
+          "weight": 400,
+          "mirrors": [
+            {
+              "url": "https://raw.githubusercontent.com/roverway/ordo-releases/9e442d866ac76968eae55a88a713ae87c473ae59/fonts/lxgw-wenkai-lite/LXGWWenKaiLite-Regular.ttf",
+              "region": "international",
+              "priority": 0
+            },
+            {
+              "url": "https://fastly.jsdelivr.net/gh/roverway/ordo-releases@9e442d866ac76968eae55a88a713ae87c473ae59/fonts/lxgw-wenkai-lite/LXGWWenKaiLite-Regular.ttf",
+              "region": "any",
+              "priority": 1
+            },
+            {
+              "url": "https://gcore.jsdelivr.net/gh/roverway/ordo-releases@9e442d866ac76968eae55a88a713ae87c473ae59/fonts/lxgw-wenkai-lite/LXGWWenKaiLite-Regular.ttf",
+              "region": "china",
+              "priority": 0
+            }
+          ]
+        },
+        {
+          "name": "LXGWWenKaiLite-Medium.ttf",
+          "weight": 500,
+          "mirrors": [
+            {
+              "url": "https://raw.githubusercontent.com/roverway/ordo-releases/9e442d866ac76968eae55a88a713ae87c473ae59/fonts/lxgw-wenkai-lite/LXGWWenKaiLite-Medium.ttf",
+              "region": "international",
+              "priority": 0
+            },
+            {
+              "url": "https://fastly.jsdelivr.net/gh/roverway/ordo-releases@9e442d866ac76968eae55a88a713ae87c473ae59/fonts/lxgw-wenkai-lite/LXGWWenKaiLite-Medium.ttf",
+              "region": "any",
+              "priority": 1
+            },
+            {
+              "url": "https://gcore.jsdelivr.net/gh/roverway/ordo-releases@9e442d866ac76968eae55a88a713ae87c473ae59/fonts/lxgw-wenkai-lite/LXGWWenKaiLite-Medium.ttf",
+              "region": "china",
+              "priority": 0
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "lxgwWenKaiScreen",
@@ -317,20 +535,33 @@
         "en": "LXGW WenKai Screen"
       },
       "description": {
-        "zh": "面向屏幕的霞鹜文楷版本，增强了文字与背景的对比。",
-        "en": "A screen-oriented edition of LXGW WenKai with stronger contrast against the background."
+        "zh": "面向屏幕的霞鹜文楷版本，增强了文字与背景的对比。单文件约 25 MB，仅提供上游国际直链（国内也可经官方页下载后导入）。",
+        "en": "A screen-oriented edition of LXGW WenKai with stronger contrast (~25 MB). Provided via upstream international release link only."
       },
       "category": "handwriting",
-      "source": "officialRedirect",
-      "officialUrl": "https://github.com/lxgw/LxgwWenKai-Screen/releases",
+      "source": "directDownload",
+      "officialUrl": "https://github.com/lxgw/LxgwWenKai-Screen/releases/tag/v1.530",
       "license": {
         "id": "LicenseRef-LXGW-WenKai-Screen",
-        "url": "https://github.com/lxgw/LxgwWenKai-Screen/tree/34f2c5602eb51d7455a0032c56ea9b0029edab53",
+        "url": "https://raw.githubusercontent.com/lxgw/LxgwWenKai-Screen/34f2c5602eb51d7455a0032c56ea9b0029edab53/OFL.txt",
         "credit": {
           "zh": "霞鹜，经霞鹜文楷派生自 Fontworks 的 Klee One · SIL 开放字体许可证 1.1",
           "en": "LXGW; derived from Fontworks Klee One via LXGW WenKai · SIL Open Font License 1.1"
         }
-      }
+      },
+      "files": [
+        {
+          "name": "LXGWWenKaiScreen.ttf",
+          "weight": 400,
+          "mirrors": [
+            {
+              "url": "https://github.com/lxgw/LxgwWenKai-Screen/releases/download/v1.530/LXGWWenKaiScreen.ttf",
+              "region": "international",
+              "priority": 0
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "smileySans",
@@ -339,20 +570,43 @@
         "en": "Smiley Sans"
       },
       "description": {
-        "zh": "将斜势中文字形与拉丁字母搭配的窄体标题字体。",
-        "en": "A condensed display face pairing slanted Chinese forms with Latin lettering."
+        "zh": "将斜势中文字形与拉丁字母搭配的窄体标题字体，提供斜体常规（400）静态单字重（v2.0.1）。",
+        "en": "A condensed display face pairing slanted Chinese forms with Latin lettering, with a static Oblique (400) face (v2.0.1)."
       },
       "category": "display",
-      "source": "officialRedirect",
+      "source": "directDownload",
       "officialUrl": "https://github.com/atelier-anchor/smiley-sans/releases",
       "license": {
         "id": "OFL-1.1",
-        "url": "https://github.com/atelier-anchor/smiley-sans/blob/67e3821f4b06cbd7155fa6fa69daff4b6f311b76/LICENSE",
+        "url": "https://raw.githubusercontent.com/roverway/ordo-releases/9e442d866ac76968eae55a88a713ae87c473ae59/fonts/smiley-sans/LICENSE",
         "credit": {
-          "zh": "atelierAnchor · SIL 开放字体许可证 1.1",
-          "en": "atelierAnchor · SIL Open Font License 1.1"
+          "zh": "atelierAnchor · 版权 © 2022–2024 · SIL 开放字体许可证 1.1",
+          "en": "atelierAnchor · Copyright © 2022–2024 · SIL Open Font License 1.1"
         }
-      }
+      },
+      "files": [
+        {
+          "name": "SmileySans-Oblique.otf",
+          "weight": 400,
+          "mirrors": [
+            {
+              "url": "https://raw.githubusercontent.com/roverway/ordo-releases/9e442d866ac76968eae55a88a713ae87c473ae59/fonts/smiley-sans/SmileySans-Oblique.otf",
+              "region": "international",
+              "priority": 0
+            },
+            {
+              "url": "https://fastly.jsdelivr.net/gh/roverway/ordo-releases@9e442d866ac76968eae55a88a713ae87c473ae59/fonts/smiley-sans/SmileySans-Oblique.otf",
+              "region": "any",
+              "priority": 1
+            },
+            {
+              "url": "https://gcore.jsdelivr.net/gh/roverway/ordo-releases@9e442d866ac76968eae55a88a713ae87c473ae59/fonts/smiley-sans/SmileySans-Oblique.otf",
+              "region": "china",
+              "priority": 0
+            }
+          ]
+        }
+      ]
     }
   ]
 }

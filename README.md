@@ -28,14 +28,19 @@ Android 新版系统包名为 `com.a40aldev.ordo`，使用固定 Ordo 签名；�
 
 ## 应用内字体目录
 
-`fonts.json` 和 `updates.json` 由同一次 Pages 部署发布。目录不包含字体文件：Ordo 直接从清单列出的上游 HTTPS 地址下载并校验。首批直装为 **Noto Sans SC 2.004** 和 **Noto Serif SC 2.003** 的简体中文静态 Regular／Medium；这是 Noto 的 SC 子集，不是 Adobe 发布的 Source Han 文件。版权见目录条目与 [SIL OFL 1.1 原文](font-catalog/Noto-CJK-OFL-1.1.txt)。其余精选项只打开官方页。
+`fonts.json` 和 `updates.json` 由同一次 Pages 部署发布。`fonts/` 目录仅托管许可证允许原样再分发、且单文件 ≤ 20 MB 的五款开源静态字体（附带各原作者许可证全文，详情见 [`fonts/PROVENANCE.md`](fonts/PROVENANCE.md)）；`update-pages.yml` 只打包 `_site/updates.json` 和 `_site/fonts.json`，不会将 `fonts/` 打进 Pages 产物。
 
-更新目录时，编辑 [`font-catalog/input.json`](font-catalog/input.json) 并增加 `revision`。从固定版本下载原始字体，每个镜像都实测完整字节、长度及摘要一致；在本仓根目录用 Ordo 源码中的生成器重新生成（不要手改输出）：
+当前目录（`revision: 2`）提供 **8 款直装开源字体（共 16 个静态文件）** 与 **4 款仅官方页引导字体**：
+- **三字重（3 × 静态文件）**：更纱黑体 `Sarasa UI SC 1.0.44`（400/600/700，本仓托管）、`Noto Sans SC 2.004`（400/500/700，上游直链）、`Noto Serif SC 2.003`（400/500/700，上游直链）、霞鹜文楷 Lite `v1.530`（300/400/500，本仓托管）。
+- **单字重**：霞鹜新晰黑 `v1.309`（400，本仓托管，IPA 1.0）、朱雀仿宋 `v0.212`（400，本仓托管）、得意黑 `v2.0.1`（400 斜体 OTF，本仓托管）、霞鹜文楷屏幕版 `v1.530`（400，约 25 MB 超 jsDelivr 20 MB 上限，仅上游国际直链）。
+- **官方引导（不镜像）**：MiSans、OPPO Sans 4.0、阿里巴巴普惠体 3.0、HarmonyOS Sans SC。
+
+更新目录时，编辑 [`font-catalog/input.json`](font-catalog/input.json) 并增加 `revision`。若新增托管字体，请**先单独提交 `fonts/` 获取固定 commit SHA**，再在 `input.json` 中引用该固定 SHA（不要引用 `@main`），并使用 Ordo 源码中的生成器重新生成（不要手改输出）：
 
 ```bash
 python3 "$ORDO_SOURCE/tool/build_font_manifest.py" font-catalog/input.json fonts.json --font-dir "$FONT_DIR"
 ```
 
-`FONT_DIR` 只用于本地生成，不提交字体。复核许可、署名、镜像和客户端安装后，将输入与生成结果同时纳入默认分支。首次部署前，将 `github-pages` 环境的部署策略收窄为仅允许 `main` 分支，去掉 `v*` 标签规则；否则历史标签的工作流仍可用只有 `updates.json` 的产物覆盖 Pages。默认分支上的 relay 会接手被拒绝的历史 Release 事件。手动运行 **Publish Update Feed** 时也只选 `main`。
+`FONT_DIR` 只用于本地扁平校验。复核许可、署名、镜像和客户端安装后，将输入与生成结果同时纳入默认分支。首次部署前，将 `github-pages` 环境的部署策略收窄为仅允许 `main` 分支，去掉 `v*` 标签规则；否则历史标签的工作流仍可用只有 `updates.json` 的产物覆盖 Pages。默认分支上的 relay 会接手被拒绝的历史 Release 事件。手动运行 **Publish Update Feed** 时也只选 `main`。
 
 部署后分别使用客户端实际配置的三个 `fonts.json` URL（不要加临时查询参数）核对 `revision` 与文件摘要，再检查 `updates.json`。Fastly／Gcore 从默认分支取同一份目录，在不同网络的缓存和连通性可能不同；在目标网络单独验收，不把它们视为独立源站。若镜像滞留旧版，先核对默认分支与 Pages 再按 [jsDelivr 缓存刷新工具](https://www.jsdelivr.com/tools/purge)处理 `@main/fonts.json`。回退也使用更高的 `revision` 重新生成，不能重发旧水位。
